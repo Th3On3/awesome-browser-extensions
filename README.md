@@ -171,6 +171,7 @@ Extensions listed here work on Chromium. When an extension also has a Firefox ve
 - [NexVid](https://evryt.online) - Upscales and enhances videos in real time.
 - [Rajiko](https://github.com/jackyzy823/rajiko) - Unblocks radiko.jp geolocation restrictions for radio.
 - [Ruffle](https://ruffle.rs) - Emulates Flash Player content in browsers.
+- [Save Image As](https://chromewebstore.google.com/detail/save-image-as-%E2%80%94-image-con/lhndcjpmpnnkinfakagdniilcefkmkec) - Right-click an image to save it as PNG, JPG, WebP or AVIF, converted on your device with no upload.
 - [SponsorBlock](https://sponsor.ajay.app) - Skips sponsors and intros in YouTube videos.
 - [Stream Recorder](https://chromewebstore.google.com/detail/stream-recorder-hls-m3u8/iogidnfllpdhagebkblkgbfijkbkjdmm) - Downloads live HLS and m3u8 streaming videos.
 - [Streaming Enhanced Netflix](https://github.com/Dreamlinerm/Netflix-Prime-Auto-Skip) - Skips intros, ads, and credits on streaming services.
