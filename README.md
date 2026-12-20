@@ -233,6 +233,7 @@ Extensions listed here work on Chromium. When an extension also has a Firefox ve
 - [Distill Web Monitor](https://distill.io) - Monitors webpages for changes and sends alerts.
 - [Google Docs Offline](https://chromewebstore.google.com/detail/documenti-google-offline/ghbmnnjooekpmoecnnnilnnbdlolhkhi) - Enables offline Docs, Sheets, and Slides editing.
 - [Google Search Navigator](https://github.com/infokiller/web-search-navigator) - Navigates search results using keyboard shortcuts.
+- [GridToSheet](https://chromewebstore.google.com/detail/gridtosheet-%E2%80%94-table-to-ex/plhfihklblemojiialkkobopfialdbpc) - Copies any web table to Excel, Google Sheets, CSV or Markdown in one click.
 - [Guide Creator](https://chromewebstore.google.com/detail/guide-creator-by-hubspot/ehpooiiliclnhifgkngbeghbkcllolko) - Creates how-to guides from captured screenshots.
 - [Linkclump](https://github.com/benblack86/linkclump) - Opens, copies, or bookmarks multiple links simultaneously.
 - [Momentum](https://momentumdash.com) - Transforms new tabs into focus dashboards.
