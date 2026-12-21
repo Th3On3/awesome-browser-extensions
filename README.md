@@ -243,6 +243,7 @@ Extensions listed here work on Chromium. When an extension also has a Firefox ve
 - [Todoist](https://todoist.com) - Organizes tasks and projects in Chrome.
 - [Typing Made Fun](https://chromewebstore.google.com/detail/typing-made-fun/oabhfhfapkhbaidkcpncflcglimcfcpb) - Plays keyboard sounds and tests typing.
 - [Vimium](https://github.com/philc/vimium) - Controls Chrome with Vim keyboard shortcuts.
+- [Visual Timer for Google Slides](https://chromewebstore.google.com/detail/visual-timer-for-google-s/fnnbpemcahjlhihddlnbhlfnimbccghc) - Turns text tags into live countdowns during Google Slides presentations.
 
 ### Research, reading and knowledge management
 
