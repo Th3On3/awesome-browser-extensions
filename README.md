@@ -317,6 +317,7 @@ Extensions listed here work on Chromium. When an extension also has a Firefox ve
 ### Tab and bookmark management
 
 - [Bookmark Import/Export](https://chromewebstore.google.com/detail/gdhpeilfkeeajillmcncaelnppiakjhn) - Imports and exports bookmarks in multiple formats.
+- [Browsevo](https://chromewebstore.google.com/detail/poifagmlmogaeijdaempobjdnnojdmap) - Saves tabs and windows into workspaces and restores them.
 - [Empty New Tab Page](https://chromewebstore.google.com/detail/empty-new-tab-page/odjfoclbnmllekbhpbgopiiaelcpeimb) - Replaces default new tab page with a blank page.
 - [Empty New Tab Page (Black)](https://chromewebstore.google.com/detail/new-tab-blank-black-page/ijmmakaohfkpngajfinbgcbbnbfhleoo) - Opens new tab as empty black page.
 - [Mark Tab Manager](https://chromewebstore.google.com/detail/filgplhfalgafolkffphilkgckdgnona) - Groups tabs automatically by domain.
