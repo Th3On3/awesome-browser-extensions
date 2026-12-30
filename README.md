@@ -313,6 +313,7 @@ Extensions listed here work on Chromium. When an extension also has a Firefox ve
 - [Gmail Labels as Tabs](https://chromewebstore.google.com/detail/gmail-labels-as-tabs/fadllmncpdhaindodhlgbheephdkopih) - Pins Gmail labels as tabs in Gmail.
 - [Reddit Enhancement Suite](https://github.com/honestbleeps/Reddit-Enhancement-Suite) - Enhances Reddit browsing with modular features.
 - [WA Bulk Message Sender](https://chromewebstore.google.com/detail/wa-bulk-message-sender-ex/nabliihgjghfkmjhmfikneofdleooicf) - Sends bulk WhatsApp messages from browsers.
+- [WA Folders](https://chromewebstore.google.com/detail/hahfpdlfieloofgjhanljbbnakinfhil?utm_source=github&utm_medium=awesome-list&utm_campaign=b1_outbox&utm_content=20261230-th3on3-browser-extensions) - Adds folder tabs, search, and chat export for WhatsApp Web.
 
 ### Tab and bookmark management
 
